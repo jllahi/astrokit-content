@@ -5,7 +5,6 @@
   "scripts": {
     "astro": "astro",
     "build": "astro build",
-    "build:remote": "astro build --remote",
     "check": "astro check --watch",
     "clean": "rimraf node_modules && rimraf .vercel/output/ && rimraf dist && rimraf .astro",
     "dev": "astro dev",

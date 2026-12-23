@@ -1,4 +1,3 @@
-import db from '@astrojs/db'
 import { unified } from '@astrojs/markdown-remark'
 import mdx from '@astrojs/mdx'
 import react from '@astrojs/react'
@@ -37,7 +36,6 @@ export default defineConfig({
     // spotlightjs(),
     AstroDevtoolbarTailwind(),
     astroExpressiveCode(),
-    db(),
     embeds(),
     icon({
       iconDir: 'src/assets/icons',

@@ -13,10 +13,6 @@ export const navigation: NavigationMenu[] = [
     title: 'Blog',
     path: '/posts',
   },
-  {
-    title: 'Guestbook',
-    path: '/guestbook',
-  },
   // {
   // 	title: "Features",
   // 	path: "#",

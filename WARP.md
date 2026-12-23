@@ -9,7 +9,6 @@ AstroKit Content is an Astro-based content management system featuring:
 - Static site generation with TypeScript support
 - Content collections for posts, pages, and categories
 - Keystatic CMS integration for content management
-- Astro DB for dynamic features (likes, guestbook)
 - TailwindCSS for styling with component variants
 - Vercel deployment with analytics
 
@@ -25,7 +24,6 @@ pnpm run start           # Alternative to dev
 
 # Building & Testing
 pnpm run build           # Clean build with type checking
-pnpm run build:remote    # Build with remote DB
 pnpm run preview         # Preview build locally
 pnpm run check           # Type check with watch mode
 
@@ -48,19 +46,11 @@ pnpm run serve           # Serve built Vercel output
 - **Storage**: Local development, GitHub-based for production (Keystatic handles branching)
 - **Content schema validation**: Zod schemas in `src/content/config.ts` ensure data integrity
 
-### Database Architecture
-
-- **Astro DB**: Lightweight SQLite-based solution for dynamic features
-- **Tables**: `Like` (post engagement), `Guestbook` (visitor messages)
-- **Actions**: Server-side form handling in `src/actions/index.ts`
-- **Seeding**: Database initialization via `db/seed.ts`
-
 ### Routing & Page Generation
 
 - **File-based routing**: Standard Astro approach with dynamic routes
 - **Pagination**: Custom utilities in `src/utils/` for paginated post listings
 - **Dynamic routes**: `[...slug].astro` patterns for posts and categories
-- **API routes**: Like tracking at `src/pages/api/likes/[slug].ts`
 
 ### Component System
 
@@ -89,8 +79,6 @@ pnpm run serve           # Serve built Vercel output
 
 - `src/content/` - Content collections (posts, pages, categories)
 - `src/data/` - Site configuration and static data
-- `src/actions/` - Server-side form handling
-- `db/` - Database configuration and seeding
 
 ### Utilities & Utils
 
@@ -120,27 +108,12 @@ Available in Keystatic editor and MDX files:
 - `<Spotify playlist="playlist_id" title="Playlist Name" />` - Spotify embed
 - `<LinkPreview id="link_id" title="Link Title" />` - Link previews
 
-## Database Operations
-
-### Development Database
-
-```bash
-# Database is handled automatically in development
-pnpm run dev  # Astro DB runs in LibSQL local mode
-```
-
-### Production Database
-
-- Uses Vercel-hosted database automatically
-- Seeded via `db/seed.ts` on first deployment
-- Actions handle form submissions (guestbook, likes)
-
 ## Deployment Notes
 
 ### Vercel Configuration
 
 - Adapter: `@astrojs/vercel` with web analytics enabled
-- Output: Static by default, server functions for API routes
+- Output: Static by default
 - Environment: Production uses GitHub-based Keystatic storage
 
 ### Build Process
@@ -168,4 +141,3 @@ pnpm run dev  # Astro DB runs in LibSQL local mode
 
 - Images automatically optimized by Astro's image service
 - MDX compilation happens at build time
-- Database queries cached during static generation where possible

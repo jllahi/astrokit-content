@@ -7,10 +7,6 @@
     {
       "name": "Blog",
       "url": "/posts"
-    },
-    {
-      "name": "Guestbook",
-      "url": "/guestbook"
     }
   ]
 }
