@@ -1,10 +1,11 @@
 ---
-import Link from '@/components/ui/Link.astro'
-import { site } from '@/data/site'
 import type { HTMLAttributes } from 'astro/types'
+import type {VariantProps} from 'tailwind-variants';
 import { getCollection } from 'astro:content'
 // import type { Category } from '@/utils/getCategories'
-import { tv, type VariantProps } from 'tailwind-variants'
+import { tv  } from 'tailwind-variants'
+import Link from '@/components/ui/Link.astro'
+import { site } from '@/data/site'
 
 export const categoriesVariants = tv({
   base: 'm-0 flex flex-wrap gap-2 p-0 place-items-center',

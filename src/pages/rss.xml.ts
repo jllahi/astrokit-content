@@ -1,7 +1,7 @@
-import { filterContent } from '@/utils/content'
-import rss from '@astrojs/rss'
 import type { APIContext } from 'astro'
+import rss from '@astrojs/rss'
 import { getCollection } from 'astro:content'
+import { filterContent } from '@/utils/content'
 // import { rssSchema } from '@astrojs/rss';
 
 export async function GET(context: APIContext) {

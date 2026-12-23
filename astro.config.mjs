@@ -1,4 +1,5 @@
 import db from '@astrojs/db'
+import { unified } from '@astrojs/markdown-remark'
 import mdx from '@astrojs/mdx'
 import react from '@astrojs/react'
 import sitemap from '@astrojs/sitemap'
@@ -13,7 +14,6 @@ import astroExpressiveCode from 'astro-expressive-code'
 import icon from 'astro-icon'
 import metaTags from 'astro-meta-tags'
 import robotsTxt from 'astro-robots-txt'
-import { unified } from '@astrojs/markdown-remark'
 import { defineConfig } from 'astro/config'
 
 // https://astro.build/config

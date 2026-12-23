@@ -1,10 +1,10 @@
-import axios from 'axios'
+import type { LikeResponseData } from './like-type'
 
 import { QueryClient, QueryClientProvider, useIsFetching, useQuery } from '@tanstack/react-query'
-import type { LikeResponseData } from './like-type'
+import axios from 'axios'
 import Spinner from './spinner'
 
-type Props = {
+interface Props {
   slug: string
 }
 

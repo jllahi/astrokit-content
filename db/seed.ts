@@ -1,4 +1,4 @@
-import { Guestbook, Like, db } from 'astro:db'
+import { db, Guestbook, Like } from 'astro:db'
 
 // https://astro.build/db/seed
 export default async function seed() {

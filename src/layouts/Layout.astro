@@ -1,15 +1,16 @@
 ---
-import '@/assets/styles/global.css'
+import type {Props as SEOProps} from 'astro-seo';
+import SpeedInsights from '@vercel/speed-insights/astro'
+import { SEO  } from 'astro-seo'
+import { ClientRouter } from 'astro:transitions'
 import Footer from '@/components/Footer.astro'
 import Header from '@/components/header/Header.astro'
 import ThemeInit from '@/components/theme/ThemeInit.astro'
 import TailwindIndicator from '@/components/utils/TailwindIndicator.astro'
 import { site } from '@/data/site'
+import '@/assets/styles/global.css'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/montserrat'
-import SpeedInsights from '@vercel/speed-insights/astro'
-import { SEO, type Props as SEOProps } from 'astro-seo'
-import { ClientRouter } from 'astro:transitions'
 
 interface Props {
   seo?: SEOProps

@@ -1,5 +1,5 @@
 ---
-import { Guestbook, db, desc } from 'astro:db'
+import { db, desc, Guestbook } from 'astro:db'
 
 const messages = await db.select().from(Guestbook).orderBy(desc(Guestbook.date))
 ---

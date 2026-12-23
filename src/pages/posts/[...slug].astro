@@ -1,5 +1,7 @@
 ---
-import { getCollection, getEntry, render, type CollectionEntry } from 'astro:content'
+import type {CollectionEntry} from 'astro:content';
+import { Debug } from 'astro:components'
+import {  getCollection, getEntry, render } from 'astro:content'
 // import { YouTube } from 'astro-embed'
 import Prose from '@/components/content/Prose.astro'
 import TableContents from '@/components/content/TableContents.astro'
@@ -15,7 +17,6 @@ import SocialShare from '@/components/utils/SocialShare.astro'
 import site from '@/data/site'
 import Layout from '@/layouts/Layout.astro'
 import postFilter from '@/utils/postFilter'
-import { Debug } from 'astro:components'
 
 export async function getStaticPaths() {
   const posts = (await getCollection('posts')).filter(postFilter)

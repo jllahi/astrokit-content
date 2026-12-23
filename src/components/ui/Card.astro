@@ -1,9 +1,10 @@
 ---
+import type { HTMLAttributes } from 'astro/types'
+import type {CollectionEntry} from 'astro:content';
+import { getImage } from 'astro:assets'
+import {  getEntry } from 'astro:content'
 import site from '@/data/site'
 import { getDay, getMonth } from '@/utils/content'
-import type { HTMLAttributes } from 'astro/types'
-import { getImage } from 'astro:assets'
-import { getEntry, type CollectionEntry } from 'astro:content'
 
 interface Props extends HTMLAttributes<'article'> {
   post: CollectionEntry<'posts'> //  CollectionEntry<ContentCollectionKey>

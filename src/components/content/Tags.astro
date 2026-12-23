@@ -1,10 +1,11 @@
 ---
+import type { HTMLAttributes } from 'astro/types'
+import type {VariantProps} from 'tailwind-variants';
+import type { Tag } from '@/utils/getUniqueTags'
+import { tv  } from 'tailwind-variants'
 import Link from '@/components/ui/Link.astro'
 import { site } from '@/data/site'
-import type { Tag } from '@/utils/getUniqueTags'
 import { slugifyStr } from '@/utils/slugify'
-import type { HTMLAttributes } from 'astro/types'
-import { tv, type VariantProps } from 'tailwind-variants'
 
 export const tagsVariants = tv({
   base: 'my-4 flex flex-wrap gap-2 p-0 place-items-center',

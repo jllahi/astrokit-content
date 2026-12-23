@@ -2,10 +2,10 @@
 // https://docs.astro.build/en/core-concepts/routing/#pagination
 // https://docs.astro.build/en/reference/api-reference/#paginate
 
-import Link from '@/components/ui/Link.astro'
 import type { Page } from 'astro'
-import { Icon } from 'astro-icon/components'
 import type { CollectionEntry } from 'astro:content'
+import { Icon } from 'astro-icon/components'
+import Link from '@/components/ui/Link.astro'
 
 interface Props {
   page: Page<CollectionEntry<'posts'>>

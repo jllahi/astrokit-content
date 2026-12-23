@@ -1,5 +1,6 @@
+import type {CollectionEntry} from 'astro:content';
+import {  getCollection } from 'astro:content'
 import site from '@/data/site'
-import { getCollection, type CollectionEntry } from 'astro:content'
 
 // export function filterContent<items>(
 export function filterContent(

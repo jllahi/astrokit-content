@@ -1,3 +1,4 @@
+import type { LikeResponseData } from './like-type'
 import {
   QueryClient,
   QueryClientProvider,
@@ -7,10 +8,9 @@ import {
   useQueryClient,
 } from '@tanstack/react-query'
 import axios from 'axios'
-import type { LikeResponseData } from './like-type'
 import Spinner from './spinner'
 
-type LikeButtonProps = {
+interface LikeButtonProps {
   slug: string
 }
 

@@ -1,7 +1,7 @@
-import { defineCollection, reference } from 'astro:content'
 // import { rssSchema } from '@astrojs/rss';
 import { glob } from 'astro/loaders'
 import { z } from 'astro/zod'
+import { defineCollection, reference } from 'astro:content'
 
 const posts = defineCollection({
   // type: 'content',

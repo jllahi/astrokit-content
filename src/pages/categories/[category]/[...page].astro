@@ -1,4 +1,7 @@
 ---
+import type { GetStaticPaths, Page } from 'astro'
+import type {CollectionEntry} from 'astro:content';
+import {  getCollection } from 'astro:content'
 import Categories from '@/components/content/Categories.astro'
 import PostList from '@/components/content/PostList.astro'
 import Divider from '@/components/ui/Divider.astro'
@@ -8,8 +11,6 @@ import Pagination from '@/components/utils/Pagination.astro'
 import site from '@/data/site'
 import Layout from '@/layouts/Layout.astro'
 import getPostsByCategory from '@/utils/getPostsByCategory'
-import type { GetStaticPaths, Page } from 'astro'
-import { getCollection, type CollectionEntry } from 'astro:content'
 
 interface Props {
   page: Page<CollectionEntry<'posts'>>
@@ -43,7 +44,7 @@ const { page, categoryName, categoryDescription } = Astro.props
 // console.dir(allCategories)
 ---
 
-<Layout seo={{ title: 'Category ' + categoryName }}>
+<Layout seo={{ title: `Category ${  categoryName}` }}>
   <Section>
     <header class="mb-2 flex flex-col">
       <Title>{categoryName}</Title>

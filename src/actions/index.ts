@@ -1,6 +1,6 @@
 import { z } from 'astro/zod'
 import { defineAction } from 'astro:actions'
-import { Guestbook, db } from 'astro:db'
+import { db, Guestbook } from 'astro:db'
 
 export const server = {
   // ...guestbookActions,

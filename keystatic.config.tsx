@@ -1,8 +1,8 @@
+import { collection, config, fields, singleton } from '@keystatic/core'
+import { block } from '@keystatic/core/content-components'
 import LinkPreview from '@/components/embed/LinkPreview'
 import SpotifyKeystatic from '@/components/embed/SpotifyKeystatic'
 import YouTubeLiteEmbed from '@/components/embed/YouTubeLiteEmbed'
-import { collection, config, fields, singleton } from '@keystatic/core'
-import { block } from '@keystatic/core/content-components'
 
 // const isDev = import.meta.env.DEV
 

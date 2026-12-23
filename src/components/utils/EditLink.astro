@@ -11,7 +11,7 @@ const segments = pathname.split('/')
 let collection = segments[1]
 let item = segments[2]
 // console.log(collection, item)
-if (item == undefined && collection !== 'posts') {
+if (item === undefined && collection !== 'posts') {
   item = collection
   collection = 'pages'
 }
